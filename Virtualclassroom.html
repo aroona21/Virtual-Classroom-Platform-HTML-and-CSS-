@@ -1,0 +1,405 @@
+<html>
+<head>
+<title>Virtual Classroom Platform</title>
+<style>
+/* Style for the page */
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 0;
+background: url('bgimg.jpg') no-repeat center center fixed;
+background-size: cover;
+color: white;
+}
+
+header {
+background-color:#19314D; 
+color: white;
+text-align: center;
+padding: 20px;
+}
+
+header img {
+max-width: 170px;
+}
+
+nav {
+display: flex;
+justify-content: center;
+background-color: rgba(255, 255, 255, 0.9);
+padding: 10px;
+}
+
+nav a {
+margin: 0 15px;
+text-decoration: none;
+color: black;
+font-weight: bold;
+}
+
+nav a:hover {
+text-decoration: underline;
+}
+
+section {
+display: none;
+padding: 20px;
+}
+
+section.active {
+display: block;
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 20px;
+background-color: rgba(255, 255, 255, 0.9);
+color: black;
+}
+
+table, th, td {
+border: 1px solid #ddd;
+text-align: center;
+padding: 10px;
+}
+
+th {
+background-color: #c6d8ec;
+color: black;
+}
+
+.subject {
+color: white;
+cursor: pointer;
+text-decoration: underline;
+}
+
+table tr:hover {
+background-color: #fdb4c3;
+}
+table caption {
+font-weight: bold;
+font-size: 22px;
+color: #000;
+margin-bottom: 10px;
+}
+
+button {
+margin-right: 20px;
+padding: 10px 20px;
+background-color: #c6d8ec;
+color: black;
+border: none;
+cursor: pointer;
+font-size: 16px;
+}
+
+button:hover {
+background-color: #fdb4c3;
+}
+</style>
+</head>
+<body>
+<header>
+<img src="bahria-university-logo.png" alt="Bahria University Logo">
+<h1>Bahria University</h1>
+</header>
+
+<nav>
+<a href="#" onclick="showSection('home')">Home</a>
+<a href="#" onclick="showSection('assignments')">Assignments</a>
+<a href="#" onclick="showSection('schedule')">Schedule</a>
+<a href="#" onclick="showSection('notes')">Notes</a>
+<a href="#" onclick="showSection('onlineClassroom')">Online Classroom</a>
+</nav>
+
+<!-- Home Section -->
+<section id="home" class="active" style="text-align: center;">
+<h2>Welcome to the Virtual Classroom</h2>
+<p>Use the navigation links above to access Assignments, Schedule, or Notes.</p>
+</section>
+
+<!-- Assignments Section -->
+<section id="assignments">
+<h2>Assignments</h2>
+<ul>
+<li class="subject" onclick="showAssignments('math')">Math</li>
+<li class="subject" onclick="showAssignments('science')">Science</li>
+<li class="subject" onclick="showAssignments('history')">History</li>
+<li class="subject" onclick="showAssignments('urdu')">Urdu</li>
+<li class="subject" onclick="showAssignments('english')">English</li>
+<li class="subject" onclick="showAssignments('socialStudies')">Social Studies</li>
+</ul>
+
+<!-- Math Assignments Table -->
+<table id="math" style="display:none;">
+<caption>Math Assignments</caption>
+<tr>
+<th>Assignment</th>
+<th>Due Date</th>
+</tr>
+<tr>
+<td>Geometry Chapter 5</td>
+<td>30th Dec</td>
+</tr>
+<tr>
+<td>Trigonometry Test</td>
+<td>5th Jan</td>
+</tr>
+</table>
+
+<!-- Science Assignments Table -->
+<table id="science" style="display:none;">
+<caption>Science Assignments</caption>
+<tr>
+<th>Assignment</th>
+<th>Due Date</th>
+</tr>
+<tr>
+<td>Physics Lab Report</td>
+<td>28th Dec</td>
+</tr>
+<tr>
+<td>Chemistry Experiment</td>
+<td>1st Jan</td>
+</tr>
+<tr>
+<td>Biology Paper</td>
+<td>7th Jan</td>
+</tr>
+</table>
+
+<!-- History Assignments Table -->
+<table id="history" style="display:none;">
+<caption>History Assignments</caption>
+<tr>
+<th>Assignment</th>
+<th>Due Date</th>
+</tr>
+<tr>
+<td>World War II Essay</td>
+<td>26th Dec</td>
+</tr>
+<tr>
+<td>Industrial Revolution Project</td>
+<td>30th Dec</td>
+</tr>
+<tr>
+<td>Ancient Civilizations Study</td>
+<td>3rd Jan</td>
+</tr>
+</table>
+
+<!-- Urdu Assignments Table -->
+<table id="urdu" style="display:none;">
+<caption>Urdu Assignments</caption>
+<tr>
+<th>Assignment</th>
+<th>Due Date</th>
+</tr>
+<tr>
+<td>Poetry Recitation</td>
+<td>30th Dec</td>
+</tr>
+<tr>
+<td>Essay on Urdu Literature</td>
+<td>2nd Jan</td>
+</tr>
+<tr>
+<td>Urdu Language Quiz</td>
+<td>5th Jan</td>
+</tr>
+</table>
+
+<!-- English Assignments Table -->
+<table id="english" style="display:none;">
+<caption>English Assignments</caption>
+<tr>
+<th>Assignment</th>
+<th>Due Date</th>
+</tr>
+<tr>
+<td>Essay on Shakespeare</td>
+<td>22nd Dec</td>
+</tr>
+<tr>
+<td>Novel Review</td>
+<td>28th Dec</td>
+</tr>
+<tr>
+<td>Poetry Analysis</td>
+<td>3rd Jan</td>
+</tr>
+</table>
+
+<!-- Social Studies Assignments Table -->
+<table id="socialStudies" style="display:none;">
+<caption>Social Studies Assignments</caption>
+<tr>
+<th>Assignment</th>
+<th>Due Date</th>
+</tr>
+<tr>
+<td>Political Systems Paper</td>
+<td>27th Dec</td>
+</tr>
+<tr>
+<td>Globalization Essay</td>
+<td>2nd Jan</td>
+</tr>
+<tr>
+<td>Economics Research</td>
+<td>5th Jan</td>
+</tr>
+</table>
+</section>
+
+<!-- Weekly Schedule Section -->
+<section id="schedule">
+<h2>Weekly Schedule</h2>
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>9.30-11.30</th>
+<th>10.30-11.30</th>
+<th>11.30-12.30</th>
+<th>12.30-1.30</th>
+<th>1.30-2.30</th>
+<th>2.30-3.30</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>Monday</th>
+<td>Mathematics</td>
+<td>Science</td>
+<td>English</td>
+<th rowspan="5">Lunch Break</th>
+<td>Social Studies</td>
+<td>Urdu</td>
+</tr>
+<tr>
+<th>Tuesday</th>
+<td>History</td>
+<td>Mathematics</td>
+<td>Science</td>
+<td>English</td>
+<td>Social Studies</td>
+</tr>
+<tr>
+<th>Wednesday</th>
+<td>English</td>
+<td>Urdu</td>
+<td>History</td>
+<td>Mathematics</td>
+<td>Science</td>
+</tr>
+<tr>
+<th>Thursday</th>
+<td>Social Studies</td>
+<td>History</td>
+<td>Mathematics</td>
+<td>Science</td>
+<td>Urdu</td>
+</tr>
+<tr>
+<th>Friday</th>
+<td>Science</td>
+<td>English</td>
+<td>Social Studies</td>
+<td>Urdu</td>
+<td>History</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<!-- Notes Section -->
+<section id="notes">
+<h2>Notes</h2>
+<p>Click on the buttons below for your subject notes:</p>
+
+<button type="button" onclick="alert('Maths notes will be available soon')">Maths</button>
+<button type="button" onclick="alert('Science  will be available soon')">Science</button>
+<button type="button" onclick="alert('History notes  will be available soon')">History</button>
+<button type="button" onclick="alert('Urdu notes  will be available soon')">Urdu</button>
+<button type="button" onclick="alert('English notes  will be available soon')">English</button>
+<button type="button" onclick="alert('Social Studies notes coming soon')">Social Studies</button>
+</section>
+
+
+<!-- Online Classroom Section -->
+<section id="onlineClassroom">
+  <h2>Join Your Online Classroom</h2>
+  <p>Enter the Meeting ID and Password below to join your class.</p>
+  <form onsubmit="joinClass(event)">
+    <label for="meetingId">Meeting ID:</label><br>
+    <input type="text" id="meetingId" name="meetingId" placeholder="Enter Meeting ID" required><br><br>
+    
+    <label for="password">Password:</label><br>
+    <input type="password" id="password" name="password" placeholder="Enter Password" required><br><br>
+    
+    <button type="submit">Join Class</button>
+  </form>
+</section>
+
+
+<script>
+
+function showSection(sectionId) {
+  // Hide all sections
+  const sections = document.querySelectorAll('section');
+  sections.forEach(section => section.classList.remove('active'));
+
+  // Show the selected section
+  const selectedSection = document.getElementById(sectionId);
+  if (selectedSection) {
+    selectedSection.classList.add('active');
+  }
+}
+
+function joinClass(event) {
+  // Prevent the form from submitting normally
+  event.preventDefault();
+  
+  // Show the alert message
+  alert('You will be able to join the class shortly!');
+  const youtubeClassLink = "https://www.youtube.com/watch?v=O5nskjZ_GoI&pp=ygUQY29tcHV0ZXIgc2NpZW5jZQ%3D%3D"; // Replace with your actual YouTube class link
+    window.open(youtubeClassLink, "_blank"); // Opens the link in a new tab
+  
+}
+
+
+
+function showSection(sectionId) {
+// Select all sections and hide them by removing the 'active' class
+const sections = document.querySelectorAll('section');
+sections.forEach(section => {
+section.classList.remove('active');
+});
+
+// Show the selected section
+const selectedSection = document.getElementById(sectionId);
+if (selectedSection) {
+selectedSection.classList.add('active');
+}
+}
+
+function showAssignments(subject) {
+// Hide all tables
+const tables = document.querySelectorAll('section#assignments table');
+tables.forEach(table => {
+table.style.display = 'none';
+});
+
+// Show the corresponding table for the clicked subject
+const table = document.getElementById(subject);
+if (table) {
+table.style.display = 'table';
+}
+}
+</script>
+</body>
+</html>
