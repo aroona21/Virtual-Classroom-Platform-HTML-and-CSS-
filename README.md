@@ -3,7 +3,7 @@
 
 📌 Overview
 
-The **Virtual Classroom Platform ** is a web-based application built using **HTML, CSS, and JavaScript** that provides students with a centralized portal to manage their academic resources. It features sections for assignments, weekly schedules, subject notes, and an online classroom joining interface.
+The **Virtual Classroom Platform** is a web-based application built using **HTML, CSS, and JavaScript** that provides students with a centralized portal to manage their academic resources. It features sections for assignments, weekly schedules, subject notes, and an online classroom joining interface.
 
 
 
