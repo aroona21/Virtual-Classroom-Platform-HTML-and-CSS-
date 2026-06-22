@@ -38,10 +38,7 @@ The **Virtual Classroom Platform ** is a web-based application built using **HTM
 
 🚀 How to Run
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/your-username/virtual-classroom-platform.git
-   ```
+1. Clone this repository
 2. Navigate to the project folder and open `Virtualclassroom.html` in any modern browser.
 3. No installations or dependencies required — it's pure HTML/CSS/JS!
 
