@@ -46,7 +46,6 @@ The **Virtual Classroom Platform ** is a web-based application built using **HTM
 3. No installations or dependencies required — it's pure HTML/CSS/JS!
 
 
-
  📸 Screenshots
 
 Home Page
@@ -65,8 +64,6 @@ Online Classroom
 > Secure join form with Meeting ID and Password fields.
 
 
-
-
 🎯 Project Goals
 
 - ✅ Easy access to assignments, schedules, and notes
@@ -75,7 +72,3 @@ Online Classroom
 - ✅ Self-paced, anytime learning support
 
 
-
----
-
-*Developed with ❤️ by Group CSL-114 — Bahria University*
